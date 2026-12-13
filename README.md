@@ -1,5 +1,7 @@
 # Mausam Vaani
 
+Deployed_link= https://mausam-vaani-blond.vercel.app/
+
 **Hyperlocal Multimodal Weather Intelligence & Agricultural Advisory Platform**
 
 An enterprise-grade, voice-first agricultural and meteorological web application designed to bridge the gap between high-precision atmospheric telemetry and field-level agrarian decision-making. Built with Next.js 14 (App Router), TypeScript, Google Gemini Multimodal AI, and multi-model weather ensembles (ECMWF IFS & NOAA GFS).
